@@ -8,9 +8,6 @@ IP-CIDR,82.156.243.185/32,no-resolve
 # medie
 DOMAIN-SUFFIX,seedhub.cc
 
-# sora
-DOMAIN-SUFFIX,sora.com
-
 # mihomo
 DOMAIN-SUFFIX,metacubex.one
 
