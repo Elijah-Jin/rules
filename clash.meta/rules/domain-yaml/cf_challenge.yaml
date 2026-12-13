@@ -1,0 +1,5 @@
+# Cloudflare 人机验证（Turnstile / Managed Challenge）
+payload:
+  - challenges.cloudflare.com
+  - +.challenges.cloudflare.com
+  - stun.cloudflare.com
