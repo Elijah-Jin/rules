@@ -14,8 +14,7 @@ DOMAIN-SUFFIX,metacubex.one
 # Linux.do
 DOMAIN-SUFFIX,linux.do
 
-# Android FCM / Phone Link
-DOMAIN,firebaseinstallations.googleapis.com
+
 
 # 国外DNS
 DOMAIN-SUFFIX,dns.google
